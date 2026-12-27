@@ -1,0 +1,12 @@
+.env
+*.key
+*.pem
+*.sqlite
+*.sqlite3
+__pycache__/
+*.pyc
+.venv/
+private/
+evidence-private/
+raw-evidence/
+*.har
